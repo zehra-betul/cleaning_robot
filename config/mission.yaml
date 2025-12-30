@@ -1,10 +1,10 @@
 rooms:
-#  - HALLWAY
+  - HALLWAY
   - BEDROOM
   - NURSERY
-#  - KITCHEN
-#  - LIVINGROOM
-#  - DININGROOM
+  - KITCHEN
+  - LIVINGROOM
+  - DININGROOM
 
 LIVINGROOM:
   entry_goal:
