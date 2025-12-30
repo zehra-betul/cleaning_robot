@@ -1,0 +1,84 @@
+material QR/KITCHEN
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture KITCHEN.png
+      }
+    }
+  }
+}
+
+material QR/LIVINGROOM
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture LIVINGROOM.png
+      }
+    }
+  }
+}
+
+material QR/BEDROOM
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture BEDROOM.png
+      }
+    }
+  }
+}
+
+material QR/DININGROOM
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture DININGROOM.png
+      }
+    }
+  }
+}
+
+material QR/HALLWAY
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture HALLWAY.png
+      }
+    }
+  }
+}
+
+material QR/NURSERY
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture NURSERY.png
+      }
+    }
+  }
+}
+

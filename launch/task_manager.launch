@@ -1,0 +1,14 @@
+<launch>
+
+  <node pkg="cleaning_robot"
+        type="qr_reader.py"
+        name="qr_reader"
+        output="screen" />
+
+  <node pkg="cleaning_robot"
+        type="task_manager.py"
+        name="task_manager"
+        output="screen" />
+
+</launch>
+

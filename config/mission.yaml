@@ -1,0 +1,74 @@
+rooms:
+#  - HALLWAY
+  - BEDROOM
+  - NURSERY
+#  - KITCHEN
+#  - LIVINGROOM
+#  - DININGROOM
+
+LIVINGROOM:
+  entry_goal:
+    x: 1.501
+    y: 3.844
+    yaw: 1.57
+  qr_expected: "ROOM=LIVINGROOM"
+  cleaning_goals:
+    - {x: 0.823, y: 2.516, yaw: 1.57}
+    - {x: 0.667, y: 4.546, yaw: 0.0}
+    - {x: 1.908, y: 4.648, yaw: 0.0}
+
+KITCHEN:
+  entry_goal:
+    x: 3.050
+    y: 1.381
+    yaw: -1.57
+  qr_expected: "ROOM=KITCHEN"
+  cleaning_goals:
+    - {x: 5.048, y: 1.497, yaw: 1.57}
+    - {x: 4.763, y: 3.995, yaw: 0.0}
+    - {x: 3.266, y: 4.464, yaw: 0.0}
+
+BEDROOM:
+  entry_goal:
+    x: -5.61
+    y: 3.67
+    yaw: 1.57
+  qr_expected: "ROOM=BEDROOM"
+  cleaning_goals:
+    - {x: -6.554, y: 4.250, yaw: 0.0}
+    - {x: -5.942, y: 3.078, yaw: -1.57}
+    - {x: -6.206, y: 1.876, yaw: 0.0}
+
+NURSERY:
+  entry_goal:
+    x: -6.5027
+    y: 0.4508
+    yaw: 0.0
+  qr_expected: "ROOM=NURSERY"
+  cleaning_goals:
+    - {x: -6.806, y: -0.772, yaw: -1.57}
+    - {x: -6.819, y: -2.302, yaw: 0.0}
+    - {x: -6.169, y: -1.344, yaw: 0.0}
+
+HALLWAY:
+  entry_goal:
+    x: -1.357
+    y: 1.651
+    yaw: -1.57
+  qr_expected: "ROOM=HALLWAY"
+  cleaning_goals:
+    - {x: -2.548, y: 2.399, yaw: 0.0}
+    - {x: -2.356, y: 3.849, yaw: 0.0}
+    - {x: -4.148, y: 1.609, yaw: 0.0}
+
+DININGROOM:
+  entry_goal:
+    x: 6.339
+    y: -0.942
+    yaw: 3.14
+  qr_expected: "ROOM=DININGROOM"
+  cleaning_goals:
+    - {x: 5.511, y: -2.126, yaw: -1.57}
+    - {x: 5.615, y: -0.795, yaw: 0.0}
+    - {x: 6.438, y: -1.398, yaw: 3.14}
+
